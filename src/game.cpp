@@ -22,7 +22,8 @@ void playGame() {
         }
 
         if (guess == target) {
-            std::cout << "You win!\n";
+            int score = attemptsRemaining * 20;
+            std::cout << "You win! Score: " << score << "/100\n";
             return;
         }
 
